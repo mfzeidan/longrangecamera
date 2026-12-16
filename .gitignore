@@ -1,0 +1,16 @@
+# Secrets
+pi-password.txt
+*.env
+
+# Generated STL files (rebuild from .scad sources)
+enclosure/*.stl
+
+# macOS
+.DS_Store
+
+# Arduino build artifacts
+firmware/**/build/
+firmware/**/cache/
+
+# Claude Code local settings
+.claude/settings.local.json
